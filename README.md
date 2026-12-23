@@ -1,6 +1,4 @@
 # Dilhedral-Reconstruction-Research-Lab
-Geometric reconstruction under symmetry
-
 How many distance measurements are needed to reconstruct a symmetric structure?
 
 The Dihedral Reconstruction Lab is a computational project built to investigate this problem. It focuses on planar structures with dihedral symmetry and examines whether their geometry can be recovered when only some of the distances between their points are known.
